@@ -1,0 +1,23 @@
+{
+  "rest": {
+    "shoulder_pan": 74.0,
+    "shoulder_lift": -102.3,
+    "elbow_flex": 97.9,
+    "wrist_flex": -103.2,
+    "wrist_roll": -85.1,
+    "gripper": 8.5
+  },
+  "ready": {
+    "shoulder_lift": 0.0,
+    "elbow_flex": 0.0,
+    "wrist_flex": 0.0
+  },
+  "hand_up": {
+    "shoulder_lift": 0.0,
+    "elbow_flex": -40.0,
+    "wrist_flex": 0.0
+  },
+  "face_me": {
+    "shoulder_pan": -102.5
+  }
+}
